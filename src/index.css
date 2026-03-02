@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    cursor: none !important;
+  }
+}
+
+@layer utilities {
+  .text-outline {
+    -webkit-text-stroke: 1px #F5F0E8;
+    color: transparent;
+  }
+
+  .noise {
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-size: 200px 200px;
+  }
+
+  .bg-grid {
+    background-image:
+      linear-gradient(rgba(245, 240, 232, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(245, 240, 232, 0.03) 1px, transparent 1px);
+    background-size: 80px 80px;
+  }
+
+  .can-glow {
+    filter:
+      drop-shadow(0 40px 80px rgba(255, 61, 0, 0.2))
+      drop-shadow(0 0 40px rgba(255, 61, 0, 0.12));
+  }
+  
+}
+
+body{
+  background: rgba(14, 8, 8, 0.77);
+}
